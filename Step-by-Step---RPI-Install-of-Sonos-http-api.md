@@ -11,23 +11,24 @@ Place SD Card into Pi, connect Ethernet and apply power
 Use Advanced Port Scanner (PC) or Fing (mobile) to find the IP address of the PI
 Use Putty to SSH into the PI (enter IP address and port 22)
 Login into Pi
-Username - pi
-password - raspberry
+* Username - pi
+* password - raspberry
 You can change the password if you like 
 
 
 **INSTALL NODE.JS & NPM**
 
-I use Node.js v8 here as there appears to be a conflict netween v10 and npm where npm doesn't work correctly. Npm is included in the Node v8 release below
+I use Node.js v8 here as there appears to be a conflict netween v10 and npm where npm doesn't work correctly. 
+Npm is included in the Node v8 release below
+
 Clone/Copy to the Pi
+* wget https://nodejs.org/dist/latest-v8.x/node-v8.16.1-linux-armv7l.tar.gz
 
-wget https://nodejs.org/dist/latest-v8.x/node-v8.16.1-linux-armv7l.tar.gz
 Extract & Install using
-
-tar -xzf node-v8.16.1-linux-armv7l.tar.gz
+* tar -xzf node-v8.16.1-linux-armv7l.tar.gz
 
 reboot Pi using 
-sudo reboot
+* sudo reboot
 
 Use following commands to veryify install
 * node -v
@@ -37,19 +38,18 @@ Use following commands to veryify install
 **INSTALL SONOS HTTP API**
 
 Clone http api files to PI
-sudo git clone https://github.com/jishi/node-sonos-http-api.git 
+* sudo git clone https://github.com/jishi/node-sonos-http-api.git 
 
-ls (will display files folder)
+* ls (will display files folder)
 
-cd node-sonos-http-api (change to api folder)
-sudo npm install --production
-cd node-sonos-http-api
-
-sudo npm start (this will start sonos-http-api service)
+* cd node-sonos-http-api (change to api folder)
+* sudo npm install --production
+* cd node-sonos-http-api
+* sudo npm start (this will start sonos-http-api service)
 You should see references to sonos rooms, etc
 
 Now open a browser and assuming your sonos zone/room name is Kitchen you can confirm that the api is working by entering the following 
-http://IP of Pi:5005/kitchen/state
+* http://IP of Pi:5005/kitchen/state
 
 For me it is http://192.168.1.240:5005/kitchen/state
 
@@ -61,17 +61,17 @@ You should see something like
 **START API ON PI POWERUP**
 
 INSTALL PM2 by running the following commands
-Reboot Pi - sudo reboot
-npm install -g pm2 
+* sudo reboot
+* npm install -g pm2 
 
-pm2 startup raspberry 
+* pm2 startup raspberry 
 or 
-pm2 startup (if error encountered)
+* pm2 startup (if error encountered)
 
-sudo env PATH=$PATH:/usr/local/bin pm2 startup raspberry -u pi
-cd node-sonos-http-api
-sudo pm2 start server.js -x --name "http-api"
-pm2 dump
+* sudo env PATH=$PATH:/usr/local/bin pm2 startup raspberry -u pi
+* cd node-sonos-http-api
+* sudo pm2 start server.js -x --name "http-api"
+* pm2 dump
 
 Reboot Pi
 sudo reboot 
@@ -79,8 +79,8 @@ sudo reboot
 Confirm service starts automatically by using browser commands above
 
 **FOR TextToSpeech function of the Sonos API**
-cd node-sonos-http-api
-sudo nano settings.json
+* cd node-sonos-http-api
+* sudo nano settings.json
 
 Amend as you need - I use AWS Polly and these are my settings
 
@@ -97,7 +97,7 @@ Amend as you need - I use AWS Polly and these are my settings
 
 
 Reboot Pi
-sudo reboot
+* sudo reboot
 
 **BOOT FROM FLASH DRIVE**
 If you have a Pi3 you can get your Pi to boot from a Flash Drive/Memory Stick by the following method
@@ -107,9 +107,9 @@ Add the SSH file in the root of both the SD Card and Flash Drive/Memory as descr
 Boot up the PI with the SD card
 SSH in the Pi
 Enter the following commands (one per line)
-sudo apt-get update && sudo apt-get upgrade
-echo program_usb_boot_mode=1 | sudo tee -a /boot/config.txt
-vcgencmd otp_dump | grep 17:
+* sudo apt-get update && sudo apt-get upgrade
+* echo program_usb_boot_mode=1 | sudo tee -a /boot/config.txt
+* vcgencmd otp_dump | grep 17:
 
 The last command should give a result like 17:3020000a
 If not then repeat the above steps
