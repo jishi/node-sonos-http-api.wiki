@@ -1,6 +1,7 @@
 Steps to install the sonos-http-api on a Raspberry Pi 3
 
 **BLANK SD CARD - Install Raspbian Buster**
+
 Download from https://www.raspberrypi.org/downloads/
 Use an application such as Win32DiskImager and a card reader to burn onto SD Card (or Flash drive)
 Before removing the SD card from the Card Reader use File explorer to view the content of the SD Card
@@ -16,6 +17,7 @@ You can change the password if you like
 
 
 **INSTALL NODE.JS & NPM**
+
 I use Node.js v8 here as there appears to be a conflict netween v10 and npm where npm doesn't work correctly. Npm is included in the Node v8 release below
 Clone/Copy to the Pi
 wget https://nodejs.org/dist/latest-v8.x/node-v8.16.1-linux-armv7l.tar.gz
@@ -31,6 +33,7 @@ npm -v
 
 
 **INSTALL SONOS HTTP API**
+
 Clone http api files to PI
 sudo git clone https://github.com/jishi/node-sonos-http-api.git 
 
@@ -54,7 +57,8 @@ You should see something like
 
 
 **START API ON PI POWERUP**
-INSTALL PM2
+
+INSTALL PM2 by running the following commands
 Reboot Pi - sudo reboot
 npm install -g pm2 
 
