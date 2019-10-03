@@ -16,6 +16,7 @@ Login into Pi
 You can change the password if you like 
 
 
+
 **INSTALL NODE.JS & NPM**
 
 I use Node.js v8 here as there appears to be a conflict netween v10 and npm where npm doesn't work correctly. 
@@ -33,6 +34,7 @@ reboot Pi using
 Use following commands to veryify install
 * node -v
 * npm -v
+
 
 
 **INSTALL SONOS HTTP API**
@@ -58,6 +60,7 @@ You should see something like
 {"volume":13,"mute":false,"equalizer":{"bass":7,"treble":9,"loudness":true},"currentTrack":{"artist":"Cork's 96fm","title":"x-sonosapi-stream:s15078?sid=254","albumArtUri":"/getaa?s=1&u=x-sonosapi-stream%3as15078%3fsid%3d254","duration":0,"uri":"x-sonosapi-stream:s15078?sid=254","trackUri":"x-sonosapi-stream:s15078?sid=254","type":"radio","stationName":"Cork's 96fm","absoluteAlbumArtUri":"http://192.168.1.63:1400/getaa?s=1&u=x-sonosapi-stream%3as15078%3fsid%3d254"},"nextTrack":{"artist":"","title":"","album":"","albumArtUri":"","duration":0,"uri":""},"trackNo":1,"elapsedTime":25197,"elapsedTimeFormatted":"06:59:57","playbackState":"PLAYING","playMode":{"repeat":"none","shuffle":false,"crossfade":false}}
 
 
+
 **START API ON PI POWERUP**
 
 INSTALL PM2 by running the following commands
@@ -77,6 +80,7 @@ Reboot Pi
 sudo reboot 
 
 Confirm service starts automatically by using browser commands above
+
 
 **FOR TextToSpeech function of the Sonos API**
 * cd node-sonos-http-api
@@ -99,7 +103,9 @@ Amend as you need - I use AWS Polly and these are my settings
 Reboot Pi
 * sudo reboot
 
+
 **BOOT FROM FLASH DRIVE**
+
 If you have a Pi3 you can get your Pi to boot from a Flash Drive/Memory Stick by the following method
 For this you will need both an SD Card and a Flash Drive/Memory Stick, both with a Raspbian image burned on
 Add the SSH file in the root of both the SD Card and Flash Drive/Memory as described above to enable SSH access from each to the Pi 
@@ -111,7 +117,8 @@ Enter the following commands (one per line)
 * echo program_usb_boot_mode=1 | sudo tee -a /boot/config.txt
 * vcgencmd otp_dump | grep 17:
 
-The last command should give a result like 17:3020000a
+The last command should give a result like 
+* 17:3020000a
 If not then repeat the above steps
 
 (taken from https://www.raspberrypi.org/documentation/hardware/raspberrypi/bootmodes/msd.md)
@@ -119,5 +126,6 @@ If not then repeat the above steps
 Power off pi
 Remove the SD Card and insert the Flash Drive/Memory Stick into one USB port
 Add power and ethernet and let it boot
+
 It can take up to 30 seconds to boot up
 SSH in as normal
