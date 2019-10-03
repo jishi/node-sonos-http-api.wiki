@@ -20,8 +20,10 @@ You can change the password if you like
 
 I use Node.js v8 here as there appears to be a conflict netween v10 and npm where npm doesn't work correctly. Npm is included in the Node v8 release below
 Clone/Copy to the Pi
+
 wget https://nodejs.org/dist/latest-v8.x/node-v8.16.1-linux-armv7l.tar.gz
 Extract & Install using
+
 tar -xzf node-v8.16.1-linux-armv7l.tar.gz
 
 reboot Pi using 
