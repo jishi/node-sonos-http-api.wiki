@@ -30,8 +30,8 @@ reboot Pi using
 sudo reboot
 
 Use following commands to veryify install
-node -v
-npm -v
+* node -v
+* npm -v
 
 
 **INSTALL SONOS HTTP API**
