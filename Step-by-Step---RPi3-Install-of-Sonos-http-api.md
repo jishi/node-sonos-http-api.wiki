@@ -23,10 +23,10 @@ I use Node.js v8 here as there appears to be a conflict netween v10 and npm wher
 Npm is included in the Node v8 release below
 
 Clone/Copy to the Pi
-* wget https://nodejs.org/dist/latest-v8.x/node-v8.16.1-linux-armv7l.tar.gz
+* wget https://nodejs.org/dist/latest-v8.x/node-v8.16.2-linux-armv6l.tar.gz
 
 Extract & Install using
-* tar -xzf node-v8.16.1-linux-armv7l.tar.gz
+* tar -xzf node-v8.16.2-linux-armv7l.tar.gz
 
 reboot Pi using 
 * sudo reboot
