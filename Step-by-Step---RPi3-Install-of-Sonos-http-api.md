@@ -27,7 +27,7 @@ Clone/Copy to the Pi
 
 Extract & Install using
 * tar -xzf node-v8.17.0-linux-armv7l.tar.gz
-* cd node-v8.17.0-linux-armv7l.tar.gz
+* cd node-v8.17.0-linux-armv7l
 * sudo cp -R * /usr/local/
 
 reboot Pi using 
