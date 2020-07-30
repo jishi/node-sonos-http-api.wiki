@@ -26,7 +26,9 @@ Clone/Copy to the Pi
 * wget https://nodejs.org/dist/latest-v8.x/node-v8.16.2-linux-armv6l.tar.gz
 
 Extract & Install using
-* tar -xzf node-v8.16.2-linux-armv7l.tar.gz
+* tar -xzf node-v8.17.0-linux-armv7l.tar.gz
+* cd node-v8.17.0-linux-armv7l.tar.gz
+* sudo cp -R * /usr/local/
 
 reboot Pi using 
 * sudo reboot
@@ -46,7 +48,6 @@ Clone http api files to PI
 
 * cd node-sonos-http-api (change to api folder)
 * sudo npm install --production
-* cd node-sonos-http-api
 * sudo npm start (this will start sonos-http-api service)
 You should see references to sonos rooms, etc
 
