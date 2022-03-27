@@ -62,7 +62,7 @@ You should see something like
 
 **START API ON PI POWERUP**
 
-INSTALL PM2 by running the following commands
+Install pm2 by running the following commands
 * sudo reboot
 * npm install -g pm2 
 
