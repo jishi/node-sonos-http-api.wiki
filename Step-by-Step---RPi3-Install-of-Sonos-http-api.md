@@ -50,9 +50,9 @@ Clone http api files to PI
 You should see references to sonos rooms, etc
 
 Now open a browser and assuming your sonos zone/room name is Kitchen you can confirm that the api is working by entering the following 
-* http://IP of Pi:5005/kitchen/state
+* http://<rpi_ip_address>:5005/kitchen/state
 
-For me it is http://192.168.1.240:5005/kitchen/state
+For me my rpi address is http://192.168.1.240:5005/kitchen/state
 
 You should see something like 
 
