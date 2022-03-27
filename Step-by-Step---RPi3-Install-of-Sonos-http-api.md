@@ -83,7 +83,8 @@ Reboot Pi using
 Confirm service starts automatically by using browser commands above
 
 
-**FOR TextToSpeech function of the Sonos API**
+**CONFIGURE TTS (TEXTTOSPEECH) FUNCTIONS OF THE SONOS API**
+If you want to use TTS, add a config
 * cd node-sonos-http-api
 * sudo nano settings.json
 
