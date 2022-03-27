@@ -1,4 +1,4 @@
-Steps to install the sonos-http-api on a Raspberry Pi 3
+Steps to install the sonos-http-api on a Raspberry Pi 3 (RPi 4 should work just the same)
 
 **BLANK SD CARD - Install Raspbian Buster**
 
@@ -84,6 +84,7 @@ Confirm service starts automatically by using browser commands above
 
 
 **CONFIGURE TTS (TEXTTOSPEECH) FUNCTIONS OF THE SONOS API**
+
 If you want to use TTS, add a config
 * cd node-sonos-http-api
 * sudo nano settings.json
