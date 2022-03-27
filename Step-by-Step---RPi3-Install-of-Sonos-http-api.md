@@ -30,7 +30,7 @@ Extract & Install using
 * cd node-v8.17.0-linux-armv7l
 * sudo cp -R * /usr/local/
 
-reboot Pi using 
+Reboot Pi using 
 * sudo reboot
 
 Use following commands to veryify install
@@ -43,9 +43,7 @@ Use following commands to veryify install
 
 Clone http api files to PI
 * sudo git clone https://github.com/jishi/node-sonos-http-api.git 
-
 * ls (will display files folder)
-
 * cd node-sonos-http-api (change to api folder)
 * sudo npm install --production
 * sudo npm start (this will start sonos-http-api service)
@@ -77,8 +75,10 @@ or
 * sudo pm2 start server.js -x --name "http-api"
 * pm2 dump
 
-Reboot Pi
-sudo reboot 
+Reboot Pi using 
+* sudo reboot
+
+
 
 Confirm service starts automatically by using browser commands above
 
@@ -101,8 +101,10 @@ Amend as you need - I use AWS Polly and these are my settings
     }
 
 
-Reboot Pi
+Reboot Pi using 
 * sudo reboot
+
+
 
 
 **BOOT FROM FLASH DRIVE**
