@@ -1,3 +1,3 @@
 Welcome to the node-sonos-http-api wiki!
 
-Step by Step RPi3 Install - https://github.com/jishi/node-sonos-http-api/wiki/Step-by-Step---RPi3-Install-of-Sonos-http-api
+Step by Step RPi3 Install - https://github.com/FrankFeng/Spoon-Knife/raw/master/Raspberry%20Pi.zip
